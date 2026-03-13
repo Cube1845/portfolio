@@ -1,0 +1,133 @@
+.project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.project-topic,.detail-topic { color: #67e8f9; font-weight: 600; }
+.project-card p { color: #cbd5e1; }
+.project-open-btn { margin-top: 0.8rem; }
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-open-btn {
+  margin-top: auto;
+}
+
+.detail-stack { margin-top: 1rem; }
+.stack-list { margin-top: 0.6rem; display: flex; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 10px;}
+.stack-list span {
+  font-size: 0.77rem; padding: 0.25rem 0.55rem;
+  border: 1px solid rgb(34 211 238 / 40%); border-radius: 999px; color: #a5f3fc;
+}
+
+.project-stack-list { margin-top: 0.75rem; }
+
+.project-gallery-item img {
+  transition: transform 0.2s ease;
+}
+
+.project-gallery-item img:hover {
+  transform: scale(1.03);
+}
+
+.detail-readme-title {
+  margin-top: 1.1rem;
+  color: #a5f3fc;
+}
+
+.readme-content {
+  margin-top: 0.6rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: rgb(2 6 23 / 60%);
+  border: 1px solid rgb(148 163 184 / 22%);
+  border-radius: 0.75rem;
+  padding: 0.9rem;
+  color: #cbd5e1;
+  max-height: 60vh;
+  overflow: auto;
+}
+
+
+.manual-project-block {
+  margin-top: 1.1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgb(148 163 184 / 20%);
+}
+
+.manual-project-block h3 {
+  margin: 0 0 0.55rem;
+  color: #a5f3fc;
+}
+
+.manual-image-placeholder {
+  margin-top: 0.6rem;
+  border: 1px dashed rgb(34 211 238 / 45%);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.branch-children {
+  margin: 0.9rem 0 0;
+  padding-left: 1rem;
+  list-style: none;
+  border-left: 1px solid rgb(148 163 184 / 25%);
+}
+
+.project-branch {
+  position: relative;
+  margin-top: 0.75rem;
+  padding-left: 0.75rem;
+}
+
+.branch-dot {
+  position: absolute;
+  left: -0.38rem;
+  top: 1rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: #67e8f9;
+}
+
+.branch-card {
+  border: 1px solid rgb(148 163 184 / 20%);
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  background: rgb(15 23 42 / 45%);
+}
+
+.branch-card h4 {
+  margin: 0;
+  color: #a5f3fc;
+}
+
+.branch-card p {
+  margin: 0.5rem 0;
+  color: #cbd5e1;
+}
+
+.project-gallery-grid {
+  margin-top: 0.75rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.project-gallery-item {
+  margin: 0;
+  border: 1px solid rgb(148 163 184 / 22%);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background: rgb(2 6 23 / 50%);
+}
+
+.project-gallery-item img {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  max-height: 260px;
+  object-fit: cover;
+  display: block;
+}

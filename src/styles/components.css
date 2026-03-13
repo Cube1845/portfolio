@@ -1,0 +1,68 @@
+.language-switch { display: inline-flex; align-items: center; gap: 0.45rem; }
+.flag-btn {
+  border: 1px solid rgb(103 232 249 / 45%);
+  border-radius: 0.75rem;
+  background: rgb(15 23 42 / 70%);
+  color: #cbd5e1;
+  padding: 0.45rem 0.65rem;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.flag-btn.active,.flag-btn:hover { background: rgb(103 232 249 / 16%); color: #a5f3fc; }
+
+.top-nav { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.tab-btn {
+  border: 0; background: transparent; color: #e2e8f0;
+  padding: 0.5rem 0.85rem; border-radius: 0.6rem; cursor: pointer; font: inherit; transition: 0.2s ease;
+}
+.tab-btn:hover { background: rgb(34 211 238 / 20%); color: #a5f3fc; }
+.tab-btn.active { background: #67e8f9; color: #022c43; font-weight: 700; }
+
+.hero { min-height: 74vh; display: flex; flex-direction: column; justify-content: center; }
+.eyebrow {
+  display: inline-flex; width: fit-content; border: 1px solid rgb(34 211 238 / 45%); border-radius: 999px;
+  padding: 0.45rem 0.9rem; color: #a5f3fc; background: rgb(34 211 238 / 10%);
+}
+.hero-copy,.section-copy { color: #cbd5e1; max-width: 70ch; line-height: 1.75; }
+.hero-actions { margin-top: 2rem; display: flex; gap: 0.85rem; flex-wrap: wrap; }
+
+.btn-primary,.btn-secondary,.project-open-btn,.back-btn {
+  border: 0; padding: 0.85rem 1.2rem; border-radius: 0.75rem;
+  font: inherit; font-weight: 600; cursor: pointer; transition: transform 0.2s ease, background 0.2s ease;
+}
+.btn-primary,.project-open-btn { background: #67e8f9; color: #022c43; }
+.btn-secondary,.back-btn { border: 1px solid rgb(103 232 249 / 45%); color: #a5f3fc; background: rgb(15 23 42 / 50%); }
+.btn-primary:hover,.btn-secondary:hover,.project-open-btn:hover,.back-btn:hover { transform: translateY(-2px); }
+
+.about-grid { margin-top: 1.5rem; display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.about-grid article,.project-card,.project-detail {
+  border: 1px solid rgb(148 163 184 / 20%); border-radius: 1rem; padding: 1rem; background: rgb(15 23 42 / 55%);
+}
+.about-grid h3,.project-card h3 { color: #a5f3fc; margin: 0.2rem 0 0.3rem; }
+
+.back-btn {
+  margin-bottom: 5px;
+}
+
+.about-card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.about-icon {
+  width: 2rem;
+  height: 2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.6rem;
+  background: rgb(34 211 238 / 16%);
+  border: 1px solid rgb(34 211 238 / 30%);
+  font-size: 1.05rem;
+}
+
+.project-link,.tab-panel a { color: #67e8f9; }
+.tab-panel small { display: block; margin-top: 1rem; color: #94a3b8; }
