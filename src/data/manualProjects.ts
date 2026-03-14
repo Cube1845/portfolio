@@ -1,6 +1,6 @@
 import type { Language, ProjectItem } from "../types/portfolio";
 
-const dirBase = "portfolio/project-gallery/";
+const dirBase = "/portfolio/project-gallery/";
 
 const projectsData: Omit<
   ProjectItem,
